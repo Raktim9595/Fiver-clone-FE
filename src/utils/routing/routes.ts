@@ -9,6 +9,7 @@ import HomePageView from '../../pages/home-page/home-page-view';
 import { RootLayout } from '../../root-layout';
 import { PATH } from './paths';
 import { BecomeASellerPage } from '../../pages/become-a-seller-page';
+import { SellerPersonalProfilePage } from '../../pages/seller-personal-profile-page';
 
 export const router = createBrowserRouter([
     {
@@ -30,6 +31,10 @@ export const router = createBrowserRouter([
                     {
                         path: PATH.SELLER_APPLICATION.ROOT,
                         Component: BecomeASellerPage,
+                    },
+                    {
+                        path: PATH.SELLER_APPLICATION.PERSONAL_PROFILE,
+                        Component: SellerPersonalProfilePage,
                     },
                 ],
             },

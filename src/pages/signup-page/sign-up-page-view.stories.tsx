@@ -11,6 +11,7 @@ import { getCountriesHandler } from '../../__mocks__/handlers/countries.handlers
 import { queryClient } from '../../utils/query-client';
 import { getTimeZonesHandler } from '../../__mocks__/handlers/timezones.handlers';
 import { getLanguagesHandler } from '../../__mocks__/handlers/language.handlers';
+import { getUserRolesHandler } from '../../__mocks__/handlers/user-roles.hadlers';
 
 const meta = {
     title: 'Pages/SignupPage',
@@ -19,7 +20,12 @@ const meta = {
     parameters: {
         layout: 'fullscreen',
         msw: {
-            handlers: [getCountriesHandler, getTimeZonesHandler, getLanguagesHandler],
+            handlers: [
+                getCountriesHandler,
+                getTimeZonesHandler,
+                getLanguagesHandler,
+                getUserRolesHandler,
+            ],
         },
     },
     decorators: [

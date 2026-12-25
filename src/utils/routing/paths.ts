@@ -5,6 +5,6 @@ export const PATH = {
     PROFILE: '/profile',
     SELLER_APPLICATION: {
         ROOT: '/seller-application',
-        ONBOARDING: '/seller-application/onboarding',
+        PERSONAL_PROFILE: '/seller-application/:id/personal-profile',
     },
 };

@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
 import { mockedAxios } from '../../utils/test-setups';
 import { mockSellerApplicationData } from '../../__mocks__/data/become-a-seller-mock.data';
-import { startSellerApplication } from './become-a-seller.service';
+import { getCurrentSellerApplication, startSellerApplication } from './become-a-seller.service';
 import axios from 'axios';
 
 beforeEach(() => {
@@ -32,6 +32,35 @@ describe('Given become a seller services, Unit Test', () => {
                 );
 
                 expect(res.data).toStrictEqual(data);
+            });
+        });
+    });
+
+    describe('Given method getCurrentSellerApplication, When called', () => {
+        describe('And the request is a success', () => {
+            test('Then it should hit proper end point and return proper data', async () => {
+                const data = mockSellerApplicationData();
+                mockedAxios.get.mockResolvedValue({
+                    data: {
+                        data,
+                    },
+                });
+
+                const res = await getCurrentSellerApplication();
+
+                expect(axios.get).toHaveBeenCalledWith(
+                    'http://raktim-backend:8080/api/seller-application/current',
+                );
+                expect(res.data).toStrictEqual(data);
+            });
+        });
+
+        describe('And the request fails', () => {
+            test('Then it should pass the error to the caller', async () => {
+                const error = new Error('Not found');
+                mockedAxios.get.mockRejectedValue(error);
+
+                await expect(getCurrentSellerApplication()).rejects.toBe(error);
             });
         });
     });
