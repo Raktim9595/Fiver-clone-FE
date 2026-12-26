@@ -19,6 +19,7 @@ const END_POINTS = {
     },
     SELLER_APPLICATION: {
         START: `${BASE_URL}/seller-application`,
+        CURRENT: `${BASE_URL}/seller-application/current`,
     },
 };
 

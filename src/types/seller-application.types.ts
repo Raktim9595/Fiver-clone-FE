@@ -81,3 +81,5 @@ export type SellerApplication = BaseCommonResponse & {
 };
 
 export type StartSellerApplicationApiResponse = BaseApiResponse<SellerApplication>;
+
+export type CurrentSellerApplicationApiResponse = BaseApiResponse<SellerApplication>;
