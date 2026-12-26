@@ -29,8 +29,9 @@ export const useBecomeASeller: UseBecomeASeller = () => {
         mutationFn: startSellerApplication,
     });
 
-    const goToPersonalProfile = (applicationId: string) =>
-        navigate(generatePath(PATH.SELLER_APPLICATION.PERSONAL_PROFILE, { id: applicationId }));
+    const goToOnboarding = (applicationId: string) => {
+        void navigate(generatePath(PATH.SELLER_APPLICATION.ONBOARDING, { id: applicationId }));
+    };
 
     const resumeApplication = async () => {
         try {
@@ -46,7 +47,7 @@ export const useBecomeASeller: UseBecomeASeller = () => {
                 throw new Error('No current seller application in the response');
             }
 
-            goToPersonalProfile(applicationId);
+            goToOnboarding(applicationId);
         } catch {
             showNotification('Could not open your seller application. Please try again.', 'error');
         }
@@ -59,13 +60,13 @@ export const useBecomeASeller: UseBecomeASeller = () => {
             },
             {
                 onSuccess: (response) => {
-                    goToPersonalProfile(response.data.id);
+                    goToOnboarding(response.data.id);
                 },
                 onError: (err) => {
                     const error = err.response?.data;
 
                     if (error?.errorCode === 'APPLICATION_ALREADY_ACTIVE') {
-                        resumeApplication();
+                        void resumeApplication();
                         return;
                     }
 

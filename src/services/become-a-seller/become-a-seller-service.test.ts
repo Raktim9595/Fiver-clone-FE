@@ -1,7 +1,11 @@
 import { beforeEach, describe, expect, test, vi } from 'vitest';
 import { mockedAxios } from '../../utils/test-setups';
 import { mockSellerApplicationData } from '../../__mocks__/data/become-a-seller-mock.data';
-import { getCurrentSellerApplication, startSellerApplication } from './become-a-seller.service';
+import {
+    getCurrentSellerApplication,
+    getSellerApplication,
+    startSellerApplication,
+} from './become-a-seller.service';
 import axios from 'axios';
 
 beforeEach(() => {
@@ -62,6 +66,20 @@ describe('Given become a seller services, Unit Test', () => {
 
                 await expect(getCurrentSellerApplication()).rejects.toBe(error);
             });
+        });
+    });
+
+    describe('Given method getSellerApplication, When called', () => {
+        test('Then it should fetch the application with that id', async () => {
+            const data = mockSellerApplicationData();
+            mockedAxios.get.mockResolvedValue({ data: { data } });
+
+            const res = await getSellerApplication(data.id);
+
+            expect(axios.get).toHaveBeenCalledWith(
+                `http://raktim-backend:8080/api/seller-application/${data.id}`,
+            );
+            expect(res.data).toStrictEqual(data);
         });
     });
 });
