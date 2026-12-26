@@ -1,5 +1,5 @@
 import { act, renderHook } from '@testing-library/react';
-import { describe, expect, test } from 'vitest';
+import { describe, expect, test, vi } from 'vitest';
 import { useStepper } from './use-stepper';
 
 const stepIds = ['personal', 'professional', 'review'];
@@ -70,5 +70,21 @@ describe('useStepper, Unit Test', () => {
 
         expect(result.current.activeStepId).toBe('review');
         expect(result.current.activeStep).toBe(3);
+    });
+
+    test('When activeStepId is passed, Then it should follow it and report changes', () => {
+        const onStepChange = vi.fn();
+        const { result, rerender } = renderHook(
+            (activeStepId: string) => useStepper({ stepIds, activeStepId, onStepChange }),
+            { initialProps: '' },
+        );
+        expect(result.current.activeStepId).toBe('personal');
+
+        act(() => result.current.goNext());
+        expect(onStepChange).toHaveBeenCalledWith('professional');
+        expect(result.current.activeStepId).toBe('personal');
+
+        rerender('review');
+        expect(result.current.activeStepId).toBe('review');
     });
 });

@@ -59,7 +59,7 @@ describe('Given useBecomeASeller hook, Unit Test', () => {
 
                 await waitFor(() => {
                     expect(mockNavigate).toHaveBeenCalledWith(
-                        '/seller-application/new-application-id/personal-profile',
+                        '/seller-application/new-application-id',
                     );
                 });
                 expect(mockedAxios.post).toHaveBeenCalledWith(
@@ -90,7 +90,7 @@ describe('Given useBecomeASeller hook, Unit Test', () => {
 
                 await waitFor(() => {
                     expect(mockNavigate).toHaveBeenCalledWith(
-                        '/seller-application/current-application-id/personal-profile',
+                        '/seller-application/current-application-id',
                     );
                 });
                 expect(mockedAxios.get).toHaveBeenCalledWith(

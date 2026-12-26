@@ -46,4 +46,18 @@ describe('Stepper, Unit Test', () => {
 
         expect(screen.getByText('Back')).toBeInTheDocument();
     });
+
+    test('When header and footer are passed, Then they should receive the controls', () => {
+        render(
+            <Stepper
+                steps={steps}
+                header={({ activeStepId }) => <p>Header on {activeStepId}</p>}
+                footer={({ goNext }) => <button onClick={goNext}>Next</button>}
+            />,
+        );
+
+        fireEvent.click(screen.getByText('Next'));
+
+        expect(screen.getByText('Header on professional')).toBeInTheDocument();
+    });
 });

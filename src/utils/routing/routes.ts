@@ -2,14 +2,20 @@ import { createBrowserRouter } from 'react-router';
 import { SignUpPage } from '../../pages/signup-page';
 import { LoginPage } from '../../pages/login-page';
 import { ProfilePage } from '../../pages/profile-page';
-import { protectedRouteLoader } from '../protected-route-loader';
+import { protectedRouteMiddleware } from '../protected-route-loader';
 import { ProtectedLayout } from '../../components/protected-layout';
 import { publicOnlyLoader } from '../public-only-loader';
 import HomePageView from '../../pages/home-page/home-page-view';
 import { RootLayout } from '../../root-layout';
 import { PATH } from './paths';
 import { BecomeASellerPage } from '../../pages/become-a-seller-page';
-import { SellerPersonalProfilePage } from '../../pages/seller-personal-profile-page';
+import {
+    SellerOnboardingPage,
+    sellerOnboardingLoader,
+    SellerOnboardingError,
+} from '../../pages/seller-onboarding-page';
+
+import { LoadingView } from '../../components/loading';
 
 export const router = createBrowserRouter([
     {
@@ -21,7 +27,7 @@ export const router = createBrowserRouter([
                 Component: HomePageView,
             },
             {
-                loader: protectedRouteLoader,
+                middleware: [protectedRouteMiddleware],
                 Component: ProtectedLayout,
                 children: [
                     {
@@ -33,8 +39,14 @@ export const router = createBrowserRouter([
                         Component: BecomeASellerPage,
                     },
                     {
-                        path: PATH.SELLER_APPLICATION.PERSONAL_PROFILE,
-                        Component: SellerPersonalProfilePage,
+                        path: PATH.SELLER_APPLICATION.ONBOARDING,
+                        Component: SellerOnboardingPage,
+                        loader: sellerOnboardingLoader,
+                        // without this, changing ?step= would rerun the loader and jump back to the saved step
+                        shouldRevalidate: ({ currentParams, nextParams }) =>
+                            currentParams.id !== nextParams.id,
+                        HydrateFallback: LoadingView,
+                        ErrorBoundary: SellerOnboardingError,
                     },
                 ],
             },

@@ -4,6 +4,9 @@ export type UseStepperProps = {
     /** Step ids, in order. */
     stepIds: string[];
     initialStepId?: string;
+    /** Set this to control the current step from outside, for example from the url. */
+    activeStepId?: string;
+    onStepChange?: (stepId: string) => void;
 };
 
 export type UseStepper = (props: UseStepperProps) => {
@@ -31,6 +34,12 @@ export type StepperProps = {
     steps: StepConfig[];
     /** Only read on first render. */
     initialStepId?: string;
+    activeStepId?: UseStepperProps['activeStepId'];
+    onStepChange?: UseStepperProps['onStepChange'];
+    /** Rendered above the steps, with access to the step controls. */
+    header?: (controls: StepperControls) => ReactNode;
+    /** Rendered below the step content, with access to the step controls. */
+    footer?: (controls: StepperControls) => ReactNode;
 };
 
 export type StepperViewProps = {

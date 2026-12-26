@@ -8512,6 +8512,585 @@ exports[`Storybook snapshots > /src/pages/profile-page/profile-page-view.stories
 </div>
 `;
 
+exports[`Storybook snapshots > /src/pages/seller-onboarding-page/seller-onboarding-page.stories.tsx -  PersonalStep matches snapshot 1`] = `
+<main
+  class="MuiBox-root css-ujbaxw"
+>
+  <button
+    class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary css-13yp7bd-MuiButtonBase-root-MuiButton-root"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="MuiButton-icon MuiButton-startIcon css-1sh91j5-MuiButton-startIcon"
+    >
+      <svg
+        aria-hidden="true"
+        class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+        data-testid="ChevronLeftIcon"
+        focusable="false"
+        viewBox="0 0 24 24"
+      >
+        <path
+          d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"
+        />
+      </svg>
+    </span>
+    Back
+  </button>
+  <div
+    class="MuiBox-root css-8atqhb"
+  >
+    <div
+      class="MuiBox-root css-17mrmyy"
+    >
+      <ol
+        class="MuiStepper-root MuiStepper-horizontal css-qh3y0w-MuiStepper-root"
+      >
+        <li
+          aria-current="step"
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-active css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-active css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  1
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-active css-1dfpv9p-MuiStepLabel-label"
+              >
+                Personal
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-disabled css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal Mui-disabled css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-disabled css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  2
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-disabled css-1dfpv9p-MuiStepLabel-label"
+              >
+                Professional
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-disabled css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal Mui-disabled css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-disabled css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  3
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-disabled css-1dfpv9p-MuiStepLabel-label"
+              >
+                Review
+              </span>
+            </span>
+          </span>
+        </li>
+      </ol>
+    </div>
+    <div
+      class="MuiBox-root css-i51og3"
+    />
+  </div>
+  <div
+    class="MuiBox-root css-tlzxsw"
+  >
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1lzzi6i-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Exit
+    </button>
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-nrkta8-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Continue
+    </button>
+  </div>
+</main>
+`;
+
+exports[`Storybook snapshots > /src/pages/seller-onboarding-page/seller-onboarding-page.stories.tsx -  ProfessionalStep matches snapshot 1`] = `
+<main
+  class="MuiBox-root css-ujbaxw"
+>
+  <button
+    class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary css-13yp7bd-MuiButtonBase-root-MuiButton-root"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="MuiButton-icon MuiButton-startIcon css-1sh91j5-MuiButton-startIcon"
+    >
+      <svg
+        aria-hidden="true"
+        class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+        data-testid="ChevronLeftIcon"
+        focusable="false"
+        viewBox="0 0 24 24"
+      >
+        <path
+          d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"
+        />
+      </svg>
+    </span>
+    Back
+  </button>
+  <div
+    class="MuiBox-root css-8atqhb"
+  >
+    <div
+      class="MuiBox-root css-17mrmyy"
+    >
+      <ol
+        class="MuiStepper-root MuiStepper-horizontal css-qh3y0w-MuiStepper-root"
+      >
+        <li
+          class="MuiStep-root MuiStep-horizontal Mui-completed css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-completed css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-completed css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                data-testid="CheckCircleIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm-2 17l-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9z"
+                />
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-completed css-1dfpv9p-MuiStepLabel-label"
+              >
+                Personal
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-active css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          aria-current="step"
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-active css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-active css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  2
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-active css-1dfpv9p-MuiStepLabel-label"
+              >
+                Professional
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-disabled css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal Mui-disabled css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-disabled css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  3
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-disabled css-1dfpv9p-MuiStepLabel-label"
+              >
+                Review
+              </span>
+            </span>
+          </span>
+        </li>
+      </ol>
+    </div>
+    <div
+      class="MuiBox-root css-i51og3"
+    />
+  </div>
+  <div
+    class="MuiBox-root css-tlzxsw"
+  >
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1lzzi6i-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Exit
+    </button>
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-nrkta8-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Continue
+    </button>
+  </div>
+</main>
+`;
+
+exports[`Storybook snapshots > /src/pages/seller-onboarding-page/seller-onboarding-page.stories.tsx -  ReviewStep matches snapshot 1`] = `
+<main
+  class="MuiBox-root css-ujbaxw"
+>
+  <button
+    class="MuiButtonBase-root MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-text MuiButton-sizeMedium MuiButton-colorPrimary css-13yp7bd-MuiButtonBase-root-MuiButton-root"
+    tabindex="0"
+    type="button"
+  >
+    <span
+      class="MuiButton-icon MuiButton-startIcon css-1sh91j5-MuiButton-startIcon"
+    >
+      <svg
+        aria-hidden="true"
+        class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
+        data-testid="ChevronLeftIcon"
+        focusable="false"
+        viewBox="0 0 24 24"
+      >
+        <path
+          d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"
+        />
+      </svg>
+    </span>
+    Back
+  </button>
+  <div
+    class="MuiBox-root css-8atqhb"
+  >
+    <div
+      class="MuiBox-root css-17mrmyy"
+    >
+      <ol
+        class="MuiStepper-root MuiStepper-horizontal css-qh3y0w-MuiStepper-root"
+      >
+        <li
+          class="MuiStep-root MuiStep-horizontal Mui-completed css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-completed css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-completed css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                data-testid="CheckCircleIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm-2 17l-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9z"
+                />
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-completed css-1dfpv9p-MuiStepLabel-label"
+              >
+                Personal
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-completed css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          class="MuiStep-root MuiStep-horizontal Mui-completed css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-completed css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-completed css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                data-testid="CheckCircleIcon"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm-2 17l-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9z"
+                />
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-completed css-1dfpv9p-MuiStepLabel-label"
+              >
+                Professional
+              </span>
+            </span>
+          </span>
+        </li>
+        <div
+          class="MuiStepConnector-root MuiStepConnector-horizontal Mui-active css-1f7yq5g-MuiStepConnector-root"
+        >
+          <span
+            class="MuiStepConnector-line css-14ncu80-MuiStepConnector-line"
+          />
+        </div>
+        <li
+          aria-current="step"
+          class="MuiStep-root MuiStep-horizontal css-mlh15c-MuiStep-root"
+        >
+          <span
+            class="MuiStepLabel-root MuiStepLabel-horizontal css-17m02e7-MuiStepLabel-root"
+          >
+            <span
+              class="MuiStepLabel-iconContainer Mui-active css-1b2ju2j-MuiStepLabel-iconContainer"
+            >
+              <svg
+                aria-hidden="true"
+                class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium MuiStepIcon-root Mui-active css-1t8gtdm-MuiSvgIcon-root-MuiStepIcon-root"
+                focusable="false"
+                viewBox="0 0 24 24"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="12"
+                />
+                <text
+                  class="MuiStepIcon-text css-1g86afo-MuiStepIcon-text"
+                  dominant-baseline="central"
+                  text-anchor="middle"
+                  x="12"
+                  y="12"
+                >
+                  3
+                </text>
+              </svg>
+            </span>
+            <span
+              class="MuiStepLabel-labelContainer css-p8xe3-MuiStepLabel-labelContainer"
+            >
+              <span
+                class="MuiStepLabel-label Mui-active css-1dfpv9p-MuiStepLabel-label"
+              >
+                Review
+              </span>
+            </span>
+          </span>
+        </li>
+      </ol>
+    </div>
+    <div
+      class="MuiBox-root css-i51og3"
+    />
+  </div>
+  <div
+    class="MuiBox-root css-tlzxsw"
+  >
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1lzzi6i-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Exit
+    </button>
+    <button
+      class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-nrkta8-MuiButtonBase-root-MuiButton-root"
+      tabindex="0"
+      type="button"
+    >
+      Continue
+    </button>
+  </div>
+</main>
+`;
+
 exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-view.stories.tsx -  SignupForm matches snapshot 1`] = `
 <form
   class="MuiStack-root css-v2woy3-MuiStack-root"
@@ -8835,14 +9414,14 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="false"
-        for="_r_5g_"
-        id="_r_5g_-label"
+        for="_r_5p_"
+        id="_r_5p_-label"
       >
         Date of Birth
       </label>
       <div
         aria-invalid="false"
-        aria-labelledby="_r_5g_-label"
+        aria-labelledby="_r_5p_-label"
         class="MuiPickersInputBase-root MuiPickersOutlinedInput-root MuiPickersInputBase-colorPrimary MuiPickersInputBase-inputSizeSmall MuiPickersInputBase-adornedEnd css-1014916-MuiPickersInputBase-root-MuiPickersOutlinedInput-root"
         role="group"
       >
@@ -8983,7 +9562,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <input
           aria-hidden="true"
           class="MuiPickersInputBase-input MuiPickersOutlinedInput-input css-31lcvl-MuiPickersInputBase-input"
-          id="_r_5g_"
+          id="_r_5p_"
           name="dateOfBirth"
           tabindex="-1"
           value=""
@@ -9061,8 +9640,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_5k_"
-          id="_r_5k_-label"
+          for="_r_5t_"
+          id="_r_5t_-label"
         >
           Select Timezone
         </label>
@@ -9076,7 +9655,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_5k_"
+            id="_r_5t_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -9129,8 +9708,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_5n_"
-          id="_r_5n_-label"
+          for="_r_60_"
+          id="_r_60_-label"
         >
           Select Countries
         </label>
@@ -9144,7 +9723,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_5n_"
+            id="_r_60_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -9201,8 +9780,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_5q_"
-          id="_r_5q_-label"
+          for="_r_63_"
+          id="_r_63_-label"
         >
           Select Language
         </label>
@@ -9216,7 +9795,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_5q_"
+            id="_r_63_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -9328,8 +9907,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="false"
-        for="_r_5u_"
-        id="_r_5u_-label"
+        for="_r_67_"
+        id="_r_67_-label"
       >
         Select Role
       </label>
@@ -9343,7 +9922,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
           autocapitalize="none"
           autocomplete="off"
           class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-          id="_r_5u_"
+          id="_r_67_"
           role="combobox"
           spellcheck="false"
           type="text"
@@ -9740,14 +10319,14 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="true"
-        for="_r_67_"
-        id="_r_67_-label"
+        for="_r_6g_"
+        id="_r_6g_-label"
       >
         Date of Birth
       </label>
       <div
         aria-invalid="false"
-        aria-labelledby="_r_67_-label"
+        aria-labelledby="_r_6g_-label"
         class="MuiPickersInputBase-root MuiPickersOutlinedInput-root MuiPickersInputBase-colorPrimary MuiPickersInputBase-inputSizeSmall MuiPickersInputBase-adornedEnd css-1014916-MuiPickersInputBase-root-MuiPickersOutlinedInput-root"
         role="group"
       >
@@ -9890,7 +10469,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <input
           aria-hidden="true"
           class="MuiPickersInputBase-input MuiPickersOutlinedInput-input css-31lcvl-MuiPickersInputBase-input"
-          id="_r_67_"
+          id="_r_6g_"
           name="dateOfBirth"
           tabindex="-1"
           value="02/25/2001"
@@ -9968,8 +10547,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_6b_"
-          id="_r_6b_-label"
+          for="_r_6k_"
+          id="_r_6k_-label"
         >
           Select Timezone
         </label>
@@ -9983,7 +10562,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_6b_"
+            id="_r_6k_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -10055,8 +10634,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_6f_"
-          id="_r_6f_-label"
+          for="_r_6o_"
+          id="_r_6o_-label"
         >
           Select Countries
         </label>
@@ -10070,7 +10649,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_6f_"
+            id="_r_6o_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -10146,8 +10725,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_6j_"
-          id="_r_6j_-label"
+          for="_r_6s_"
+          id="_r_6s_-label"
         >
           Select Language
         </label>
@@ -10161,7 +10740,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_6j_"
+            id="_r_6s_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -10292,8 +10871,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="true"
-        for="_r_6o_"
-        id="_r_6o_-label"
+        for="_r_71_"
+        id="_r_71_-label"
       >
         Select Role
       </label>
@@ -10307,7 +10886,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
           autocapitalize="none"
           autocomplete="off"
           class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-          id="_r_6o_"
+          id="_r_71_"
           role="combobox"
           spellcheck="false"
           type="text"
@@ -10723,14 +11302,14 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="true"
-        for="_r_72_"
-        id="_r_72_-label"
+        for="_r_7b_"
+        id="_r_7b_-label"
       >
         Date of Birth
       </label>
       <div
         aria-invalid="false"
-        aria-labelledby="_r_72_-label"
+        aria-labelledby="_r_7b_-label"
         class="MuiPickersInputBase-root MuiPickersOutlinedInput-root MuiPickersInputBase-colorPrimary MuiPickersInputBase-inputSizeSmall MuiPickersInputBase-adornedEnd css-1014916-MuiPickersInputBase-root-MuiPickersOutlinedInput-root"
         role="group"
       >
@@ -10873,7 +11452,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <input
           aria-hidden="true"
           class="MuiPickersInputBase-input MuiPickersOutlinedInput-input css-31lcvl-MuiPickersInputBase-input"
-          id="_r_72_"
+          id="_r_7b_"
           name="dateOfBirth"
           tabindex="-1"
           value="02/25/2001"
@@ -10951,8 +11530,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_76_"
-          id="_r_76_-label"
+          for="_r_7f_"
+          id="_r_7f_-label"
         >
           Select Timezone
         </label>
@@ -10966,7 +11545,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_76_"
+            id="_r_7f_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -11038,8 +11617,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_7a_"
-          id="_r_7a_-label"
+          for="_r_7j_"
+          id="_r_7j_-label"
         >
           Select Countries
         </label>
@@ -11053,7 +11632,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_7a_"
+            id="_r_7j_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -11129,8 +11708,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="true"
-          for="_r_7e_"
-          id="_r_7e_-label"
+          for="_r_7n_"
+          id="_r_7n_-label"
         >
           Select Language
         </label>
@@ -11144,7 +11723,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_7e_"
+            id="_r_7n_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -11275,8 +11854,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeSmall MuiInputLabel-outlined css-hvjq6j-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="true"
-        for="_r_7j_"
-        id="_r_7j_-label"
+        for="_r_7s_"
+        id="_r_7s_-label"
       >
         Select Role
       </label>
@@ -11290,7 +11869,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
           autocapitalize="none"
           autocomplete="off"
           class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-          id="_r_7j_"
+          id="_r_7s_"
           role="combobox"
           spellcheck="false"
           type="text"
@@ -11356,7 +11935,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
   <button
     class="MuiButtonBase-root MuiButton-root MuiButton-loading MuiButton-contained MuiButton-sizeMedium MuiButton-colorSuccess MuiButton-loadingPositionCenter Mui-disabled MuiButton-root MuiButton-loading MuiButton-contained MuiButton-sizeMedium MuiButton-colorSuccess MuiButton-loadingPositionCenter css-1elmdwi-MuiButtonBase-root-MuiButton-root"
     disabled=""
-    id="_r_7n_"
+    id="_r_80_"
     tabindex="-1"
     type="submit"
   >
@@ -11368,7 +11947,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         class="MuiButton-loadingIndicator css-14m8o6v-MuiButton-loadingIndicator"
       >
         <span
-          aria-labelledby="_r_7n_"
+          aria-labelledby="_r_80_"
           class="MuiCircularProgress-root MuiCircularProgress-indeterminate MuiCircularProgress-colorInherit css-gxw4l9-MuiCircularProgress-root"
           role="progressbar"
           style="width: 16px; height: 16px;"
@@ -11768,15 +12347,15 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-error MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="false"
-        for="_r_7t_"
-        id="_r_7t_-label"
+        for="_r_86_"
+        id="_r_86_-label"
       >
         Date of Birth
       </label>
       <div
-        aria-describedby="_r_7t_-helper-text"
+        aria-describedby="_r_86_-helper-text"
         aria-invalid="true"
-        aria-labelledby="_r_7t_-label"
+        aria-labelledby="_r_86_-label"
         aria-live="polite"
         class="MuiPickersInputBase-root MuiPickersOutlinedInput-root Mui-error MuiPickersInputBase-colorPrimary MuiPickersInputBase-inputSizeSmall MuiPickersInputBase-adornedEnd css-1014916-MuiPickersInputBase-root-MuiPickersOutlinedInput-root"
         role="group"
@@ -11918,7 +12497,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <input
           aria-hidden="true"
           class="MuiPickersInputBase-input MuiPickersOutlinedInput-input css-31lcvl-MuiPickersInputBase-input"
-          id="_r_7t_"
+          id="_r_86_"
           name="dateOfBirth"
           tabindex="-1"
           value=""
@@ -11926,7 +12505,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       </div>
       <p
         class="MuiFormHelperText-root Mui-error MuiFormHelperText-sizeSmall MuiFormHelperText-contained css-2s8ubb-MuiFormHelperText-root"
-        id="_r_7t_-helper-text"
+        id="_r_86_-helper-text"
       >
         Date of birth is required
       </p>
@@ -12009,8 +12588,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-error MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_81_"
-          id="_r_81_-label"
+          for="_r_8a_"
+          id="_r_8a_-label"
         >
           Select Timezone
         </label>
@@ -12019,13 +12598,13 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         >
           <input
             aria-autocomplete="list"
-            aria-describedby="_r_81_-helper-text"
+            aria-describedby="_r_8a_-helper-text"
             aria-expanded="false"
             aria-invalid="true"
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_81_"
+            id="_r_8a_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -12069,7 +12648,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         </div>
         <p
           class="MuiFormHelperText-root Mui-error MuiFormHelperText-sizeSmall MuiFormHelperText-contained css-2s8ubb-MuiFormHelperText-root"
-          id="_r_81_-helper-text"
+          id="_r_8a_-helper-text"
         >
           Time zone is required
         </p>
@@ -12084,8 +12663,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-error MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_84_"
-          id="_r_84_-label"
+          for="_r_8d_"
+          id="_r_8d_-label"
         >
           Select Countries
         </label>
@@ -12094,13 +12673,13 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         >
           <input
             aria-autocomplete="list"
-            aria-describedby="_r_84_-helper-text"
+            aria-describedby="_r_8d_-helper-text"
             aria-expanded="false"
             aria-invalid="true"
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_84_"
+            id="_r_8d_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -12144,7 +12723,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         </div>
         <p
           class="MuiFormHelperText-root Mui-error MuiFormHelperText-sizeSmall MuiFormHelperText-contained css-2s8ubb-MuiFormHelperText-root"
-          id="_r_84_-helper-text"
+          id="_r_8d_-helper-text"
         >
           Country is required
         </p>
@@ -12163,8 +12742,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         <label
           class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary Mui-error MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
           data-shrink="false"
-          for="_r_87_"
-          id="_r_87_-label"
+          for="_r_8g_"
+          id="_r_8g_-label"
         >
           Select Language
         </label>
@@ -12173,13 +12752,13 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         >
           <input
             aria-autocomplete="list"
-            aria-describedby="_r_87_-helper-text"
+            aria-describedby="_r_8g_-helper-text"
             aria-expanded="false"
             aria-invalid="true"
             autocapitalize="none"
             autocomplete="off"
             class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-            id="_r_87_"
+            id="_r_8g_"
             role="combobox"
             spellcheck="false"
             type="text"
@@ -12223,7 +12802,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
         </div>
         <p
           class="MuiFormHelperText-root Mui-error MuiFormHelperText-sizeSmall MuiFormHelperText-contained css-2s8ubb-MuiFormHelperText-root"
-          id="_r_87_-helper-text"
+          id="_r_8g_-helper-text"
         >
           Language is required
         </p>
@@ -12304,8 +12883,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
       <label
         class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
         data-shrink="false"
-        for="_r_8b_"
-        id="_r_8b_-label"
+        for="_r_8k_"
+        id="_r_8k_-label"
       >
         Select Role
       </label>
@@ -12319,7 +12898,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-form/sign-up-form-
           autocapitalize="none"
           autocomplete="off"
           class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-          id="_r_8b_"
+          id="_r_8k_"
           role="combobox"
           spellcheck="false"
           type="text"
@@ -12871,14 +13450,14 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
             <label
               class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
               data-shrink="false"
-              for="_r_8k_"
-              id="_r_8k_-label"
+              for="_r_8t_"
+              id="_r_8t_-label"
             >
               Date of Birth
             </label>
             <div
               aria-invalid="false"
-              aria-labelledby="_r_8k_-label"
+              aria-labelledby="_r_8t_-label"
               class="MuiPickersInputBase-root MuiPickersOutlinedInput-root MuiPickersInputBase-colorPrimary MuiPickersInputBase-inputSizeSmall MuiPickersInputBase-adornedEnd css-1014916-MuiPickersInputBase-root-MuiPickersOutlinedInput-root"
               role="group"
             >
@@ -13019,7 +13598,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
               <input
                 aria-hidden="true"
                 class="MuiPickersInputBase-input MuiPickersOutlinedInput-input css-31lcvl-MuiPickersInputBase-input"
-                id="_r_8k_"
+                id="_r_8t_"
                 name="dateOfBirth"
                 tabindex="-1"
                 value=""
@@ -13097,8 +13676,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
               <label
                 class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
                 data-shrink="false"
-                for="_r_8o_"
-                id="_r_8o_-label"
+                for="_r_91_"
+                id="_r_91_-label"
               >
                 Select Timezone
               </label>
@@ -13112,7 +13691,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
                   autocapitalize="none"
                   autocomplete="off"
                   class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-                  id="_r_8o_"
+                  id="_r_91_"
                   role="combobox"
                   spellcheck="false"
                   type="text"
@@ -13165,8 +13744,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
               <label
                 class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
                 data-shrink="false"
-                for="_r_8r_"
-                id="_r_8r_-label"
+                for="_r_94_"
+                id="_r_94_-label"
               >
                 Select Countries
               </label>
@@ -13180,7 +13759,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
                   autocapitalize="none"
                   autocomplete="off"
                   class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-                  id="_r_8r_"
+                  id="_r_94_"
                   role="combobox"
                   spellcheck="false"
                   type="text"
@@ -13237,8 +13816,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
               <label
                 class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
                 data-shrink="false"
-                for="_r_8u_"
-                id="_r_8u_-label"
+                for="_r_97_"
+                id="_r_97_-label"
               >
                 Select Language
               </label>
@@ -13252,7 +13831,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
                   autocapitalize="none"
                   autocomplete="off"
                   class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-                  id="_r_8u_"
+                  id="_r_97_"
                   role="combobox"
                   spellcheck="false"
                   type="text"
@@ -13364,8 +13943,8 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
             <label
               class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-sizeSmall MuiInputLabel-outlined css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root"
               data-shrink="false"
-              for="_r_92_"
-              id="_r_92_-label"
+              for="_r_9b_"
+              id="_r_9b_-label"
             >
               Select Role
             </label>
@@ -13379,7 +13958,7 @@ exports[`Storybook snapshots > /src/pages/signup-page/sign-up-page-view.stories.
                 autocapitalize="none"
                 autocomplete="off"
                 class="MuiInputBase-input MuiOutlinedInput-input MuiAutocomplete-input MuiAutocomplete-inputFocused css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input"
-                id="_r_92_"
+                id="_r_9b_"
                 role="combobox"
                 spellcheck="false"
                 type="text"
