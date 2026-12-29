@@ -9,12 +9,6 @@ export const SellerOnboardingStepIds = {
 export type SellerOnboardingStepId =
     (typeof SellerOnboardingStepIds)[keyof typeof SellerOnboardingStepIds];
 
-export const SELLER_ONBOARDING_STEPS = [
-    { id: SellerOnboardingStepIds.PERSONAL, label: 'Personal', content: null },
-    { id: SellerOnboardingStepIds.PROFESSIONAL, label: 'Professional', content: null },
-    { id: SellerOnboardingStepIds.REVIEW, label: 'Review', content: null },
-];
-
 export const STEP_QUERY_PARAM = 'step';
 
 export const STEP_ID_BY_APPLICATION_STEP: Record<SellerOnBoardingSteps, SellerOnboardingStepId> = {

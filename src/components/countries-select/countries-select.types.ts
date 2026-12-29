@@ -12,6 +12,9 @@ export type CountriesSelectProps = Pick<
 > & {
     error?: boolean;
     helperText?: string;
+    id?: string;
+    /** Pass an empty string when the label is rendered outside the field. */
+    label?: string;
 };
 
 export type CountriesSelectViewProps = ReturnType<UseCountriesSelect> & CountriesSelectProps;

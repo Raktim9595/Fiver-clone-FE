@@ -10,6 +10,7 @@ const FormInput = <T extends FieldValues>({
     type = 'text',
     icon,
     error,
+    ...inputProps
 }: FormInputProps<T>) => {
     return (
         <Controller
@@ -18,6 +19,7 @@ const FormInput = <T extends FieldValues>({
             render={({ field }) => (
                 <CustomInput
                     {...field}
+                    {...inputProps}
                     label={label}
                     placeholder={placeholder}
                     type={type}

@@ -1,5 +1,8 @@
 import TextField from '@mui/material/TextField';
-import Autocomplete, { autocompleteClasses } from '@mui/material/Autocomplete';
+import Autocomplete, {
+    autocompleteClasses,
+    type AutocompleteValue,
+} from '@mui/material/Autocomplete';
 import useMediaQuery from '@mui/material/useMediaQuery';
 import ListSubheader from '@mui/material/ListSubheader';
 import Popper from '@mui/material/Popper';
@@ -135,9 +138,11 @@ const StyledPopper = styled(Popper)({
     },
 });
 
-const VirtualizedAutoComplete = <T,>({
+const VirtualizedAutoComplete = <T, Multiple extends boolean = false>({
+    id,
+    multiple,
     onChange,
-    value = null,
+    value,
     label,
     options,
     getOptionLabel,
@@ -145,7 +150,7 @@ const VirtualizedAutoComplete = <T,>({
     helperText,
     isLoading = false,
     groupBy,
-}: VirtualizedAutoCompleteViewProps<T>) => {
+}: VirtualizedAutoCompleteViewProps<T, Multiple>) => {
     // Use react-window v2's useListRef hook for imperative API access
     const internalListRef = useListRef(null);
     const optionIndexMapRef = useRef<Map<string, number>>(new Map());
@@ -168,7 +173,16 @@ const VirtualizedAutoComplete = <T,>({
     const resolvedGroupBy = groupBy ?? defaultGroupBy;
 
     return (
-        <Autocomplete<T>
+        <Autocomplete<T, Multiple>
+            id={id}
+            multiple={multiple}
+            {...(multiple && {
+                filterSelectedOptions: true,
+                disableCloseOnSelect: true,
+                // Saved values are new objects, so compare what the user sees.
+                isOptionEqualToValue: (option: T, selected: T) =>
+                    getOptionLabel(option) === getOptionLabel(selected),
+            })}
             disableListWrap
             options={options}
             groupBy={resolvedGroupBy}
@@ -191,7 +205,9 @@ const VirtualizedAutoComplete = <T,>({
                 popper: StyledPopper,
             }}
             loading={isLoading}
-            value={value}
+            value={
+                (value ?? (multiple ? [] : null)) as AutocompleteValue<T, Multiple, false, false>
+            }
             onChange={onChange}
             fullWidth
             slotProps={{

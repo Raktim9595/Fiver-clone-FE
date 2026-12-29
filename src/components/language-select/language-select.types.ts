@@ -6,12 +6,17 @@ export type UseLangugageSelect = () => {
     isLoading: boolean;
 };
 
-export type LanguageSelectProps = Pick<
-    AutocompleteProps<Language, false, false, false>,
+export type LanguageSelectProps<Multiple extends boolean = false> = Pick<
+    AutocompleteProps<Language, Multiple, false, false>,
     'onChange' | 'value'
 > & {
+    multiple?: Multiple;
     error?: boolean;
     helperText?: string;
+    id?: string;
+    /** Pass an empty string when the label is rendered outside the field. */
+    label?: string;
 };
 
-export type LanguageSelectViewProps = ReturnType<UseLangugageSelect> & LanguageSelectProps;
+export type LanguageSelectViewProps<Multiple extends boolean = false> =
+    ReturnType<UseLangugageSelect> & LanguageSelectProps<Multiple>;
