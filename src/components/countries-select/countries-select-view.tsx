@@ -9,12 +9,15 @@ export const CountriesSelectView = ({
     helperText,
     onChange,
     value,
+    id,
+    label = 'Select Countries',
 }: CountriesSelectViewProps) => {
     return (
         <VirtualizedAutoComplete<Country>
             options={countries}
             getOptionLabel={(option) => option.name}
-            label="Select Countries"
+            id={id}
+            label={label}
             isLoading={isLoading}
             value={value}
             error={error}

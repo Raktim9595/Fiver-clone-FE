@@ -1,7 +1,8 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { describe, expect, test } from 'vitest';
 import { mockNavigate } from '../../utils/test-setups';
+import { renderWithWrapper } from '../../utils/test-wrapper';
 import SellerOnboardingPage from './seller-onboarding';
 
 const renderPage = (step: string) => {
@@ -9,7 +10,7 @@ const renderPage = (step: string) => {
         [{ path: '/seller-application/:id', element: <SellerOnboardingPage /> }],
         { initialEntries: [`/seller-application/application-id?step=${step}`] },
     );
-    render(<RouterProvider router={router} />);
+    renderWithWrapper(<RouterProvider router={router} />);
 
     return { getSearch: () => router.state.location.search };
 };

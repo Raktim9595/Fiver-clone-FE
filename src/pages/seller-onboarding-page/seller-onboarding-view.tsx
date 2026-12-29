@@ -3,15 +3,25 @@ import ChevronLeftIcon from '@mui/icons-material/ChevronLeft';
 import { CustomStepper } from '../../components/stepper';
 import { SELLER_COLORS } from '../become-a-seller-page/become-a-seller-page.types';
 import {
-    SELLER_ONBOARDING_STEPS,
+    SellerOnboardingStepIds,
     type SellerOnboardingPageViewProps,
 } from './seller-onboarding-page.types';
+import { PersonalProfileForm } from './personal-profile-form';
 
 export const SellerOnboardingPageView = ({
     activeStepId,
     handleStepChange,
     handleExit,
 }: SellerOnboardingPageViewProps) => {
+    const SELLER_ONBOARDING_STEPS = [
+        {
+            id: SellerOnboardingStepIds.PERSONAL,
+            label: 'Personal',
+            content: <PersonalProfileForm />,
+        },
+        { id: SellerOnboardingStepIds.PROFESSIONAL, label: 'Professional', content: null },
+        { id: SellerOnboardingStepIds.REVIEW, label: 'Review', content: null },
+    ];
     return (
         <Box
             component="main"
@@ -38,7 +48,7 @@ export const SellerOnboardingPageView = ({
                         Back
                     </Button>
                 )}
-                footer={({ isLastStep, goNext }) => (
+                footer={({ goNext }) => (
                     <Box
                         sx={{
                             display: 'flex',

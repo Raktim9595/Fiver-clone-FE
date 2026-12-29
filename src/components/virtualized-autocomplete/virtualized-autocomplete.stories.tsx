@@ -72,3 +72,16 @@ export const VirtualizedAutoCompleteWithErros: Story = {
 export const VirtualizedAutoCompleteLoading: Story = {
     render: () => <StoryWrapper isLoading />,
 };
+
+export const VirtualizedAutoCompleteMultiple: Story = {
+    render: () => (
+        <VirtualizedAutoComplete<Country, true>
+            multiple
+            options={options}
+            getOptionLabel={(option) => option.name}
+            label="Select countries"
+            value={[options[0], options[1]]}
+            onChange={() => {}}
+        />
+    ),
+};
